@@ -1,0 +1,9 @@
+langchain
+langchain_community
+langchain_groq
+langchain_huggingface
+python-dotenv
+bs4
+ipykernel
+chromadb
+sentence-transformers
